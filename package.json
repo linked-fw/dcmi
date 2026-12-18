@@ -50,7 +50,7 @@
   },
   "types": "index.d.ts",
   "dependencies": {
-    "@_linked/core": "^3.0.0",
+    "@_linked/core": "^5.0.0",
     "@_linked/xsd": "^2.0.0"
   },
   "devDependencies": {
